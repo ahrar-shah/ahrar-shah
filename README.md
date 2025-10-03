@@ -54,11 +54,8 @@ I’m always exploring new languages and frameworks — **JoJo language** is one
 Check out my online presence:
 
 - **Portfolio / Personal site**: [AS-Developers](https://as-developers.ct.ws)  
-- **GitHub**: [github.com/YourUsername](https://github.com/ahrar-shah)  
-- **Email**: your.email@example.com  
-- **LinkedIn / Twitter / etc.**: (add your social links)  
+- **GitHub**: [github.com/ahrar-shah](https://github.com/ahrar-shah)  
+- **Email**: ahrar.0932@gmail.com   
 
 ---
-
-## 📈 GitHub Stats
 
